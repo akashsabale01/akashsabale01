@@ -66,11 +66,20 @@ I'm a **Full Stack Developer** passionate about building impactful web and mobil
 
 ---
 
+### 🚀 **Now Building**
+
+- 🛒 **OpoShop MCP**: an MCP server that lets e-commerce sellers run their store from Claude and ChatGPT, built in Python on EverBee's Open APIs
+- 🧩 **EverBee**: Full Stack Developer working on GraphQL APIs, the OpoShop admin in React, and checkout
+
+---
+
 ### 🤝 **Connect with Me**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akashsabale)  
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=netlify&logoColor=white)](https://akashsabale.netlify.app)  
 
 ---
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=akashsabale01&label=Profile%20views&color=brightgreen&style=for-the-badge" alt="akashsabale01" /> </p>
+<p align="center">
+  <img src="https://anime-counter.lulushu.workers.dev/@akashsabale01?theme=aot" height="100" alt="Visitor Counter" />
+</p>
 
