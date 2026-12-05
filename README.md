@@ -19,7 +19,7 @@
 
 **[akash.meowed-at.me](https://akash.meowed-at.me/)**: 134 themes you can switch between, each one a full redesign, from retro OS skins to a 3D Attack on Titan scene.
 
-_Launch video:_
+_Portfolio Showcase Video:_
 
 
 https://github.com/user-attachments/assets/dff6dc15-bb09-4f9b-8767-d4b7fe0f845b
