@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://akash.meowed-at.me/"><img src="https://img.shields.io/badge/Portfolio-akash.meowed--at.me-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://sky.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-sky.is--a.dev-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/akashsabale"><img src="https://img.shields.io/badge/LinkedIn-Let's_talk-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
@@ -17,7 +17,7 @@
 
 ### 🎨 **My portfolio**
 
-**[akash.meowed-at.me](https://akash.meowed-at.me/)**: 134 themes you can switch between, each one a full redesign, from retro OS skins to a 3D Attack on Titan scene.
+**[sky.is-a.dev](https://sky.is-a.dev/)**: 134 themes you can switch between, each one a full redesign, from retro OS skins to a 3D Attack on Titan scene.
 
 _Portfolio Showcase Video:_
 
@@ -60,7 +60,7 @@ https://github.com/user-attachments/assets/dff6dc15-bb09-4f9b-8767-d4b7fe0f845b
 
 ### 📬 **Let's build something**
 
-Got a store, an idea or a weird API problem? Reach out on [LinkedIn](https://www.linkedin.com/in/akashsabale) or [my portfolio](https://akash.meowed-at.me/).
+Got a store, an idea or a weird API problem? Reach out on [LinkedIn](https://www.linkedin.com/in/akashsabale) or [my portfolio](https://sky.is-a.dev/).
 
 <p align="center">
   <img src="https://anime-counter.lulushu.workers.dev/@akashsabale01?theme=aot" height="100" alt="Visitor Counter" />
